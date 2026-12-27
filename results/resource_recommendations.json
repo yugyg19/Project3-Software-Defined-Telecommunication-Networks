@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-27T10:34:36.353217+00:00",
+  "mode": "OBSERVE_ONLY",
+  "control_actions_executed": 0,
+  "recommendations": [
+    {
+      "record": 1,
+      "condition": "NORMAL_OR_UNCLASSIFIED",
+      "recommendation": "Continue monitoring; no resource change recommended.",
+      "execution": "DRY_RUN_ONLY"
+    },
+    {
+      "record": 2,
+      "condition": "NORMAL_OR_UNCLASSIFIED",
+      "recommendation": "Continue monitoring; no resource change recommended.",
+      "execution": "DRY_RUN_ONLY"
+    },
+    {
+      "record": 3,
+      "condition": "HIGH_LOAD",
+      "recommendation": "Review PRB allocation and consider load balancing.",
+      "execution": "DRY_RUN_ONLY"
+    },
+    {
+      "record": 4,
+      "condition": "HIGH_LOAD",
+      "recommendation": "Review PRB allocation and consider load balancing.",
+      "execution": "DRY_RUN_ONLY"
+    },
+    {
+      "record": 5,
+      "condition": "NORMAL_OR_UNCLASSIFIED",
+      "recommendation": "Continue monitoring; no resource change recommended.",
+      "execution": "DRY_RUN_ONLY"
+    }
+  ]
+}

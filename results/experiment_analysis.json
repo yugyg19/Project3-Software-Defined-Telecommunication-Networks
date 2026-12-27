@@ -1,0 +1,38 @@
+[
+  {
+    "scenario": "baseline",
+    "data_type": "SIMULATED",
+    "sample_count": 2,
+    "average_PRB_usage_DL": 32.5,
+    "average_PRB_usage_UL": 16.5,
+    "average_DRB_UEThpDl": 47.0,
+    "average_DRB_UEThpUl": 13.5
+  },
+  {
+    "scenario": "high_load",
+    "data_type": "SIMULATED",
+    "sample_count": 2,
+    "average_PRB_usage_DL": 91.5,
+    "average_PRB_usage_UL": 80.0,
+    "average_DRB_UEThpDl": 12.5,
+    "average_DRB_UEThpUl": 4.5
+  },
+  {
+    "scenario": "low_load",
+    "data_type": "SIMULATED",
+    "sample_count": 2,
+    "average_PRB_usage_DL": 22.5,
+    "average_PRB_usage_UL": 11.0,
+    "average_DRB_UEThpDl": 51.0,
+    "average_DRB_UEThpUl": 15.5
+  },
+  {
+    "scenario": "normal_load",
+    "data_type": "SIMULATED",
+    "sample_count": 2,
+    "average_PRB_usage_DL": 57.5,
+    "average_PRB_usage_UL": 36.5,
+    "average_DRB_UEThpDl": 33.5,
+    "average_DRB_UEThpUl": 9.5
+  }
+]

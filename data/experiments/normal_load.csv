@@ -1,0 +1,3 @@
+timestamp,PRB_usage_DL,PRB_usage_UL,DRB_UEThpDl,DRB_UEThpUl
+normal_load-1,55,35,35,10
+normal_load-2,60,38,32,9

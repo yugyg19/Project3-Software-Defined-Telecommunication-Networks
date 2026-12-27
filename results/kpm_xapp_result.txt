@@ -1,0 +1,1 @@
+KPM xApp test SUCCESSFULLY completed; registered E2 nodes: 1; KPM: 2; RC: 3

@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-27T10:34:36.223982+00:00",
+  "source": "/home/yugendarraja/Project3-Software-Defined-Telecommunication-Networks/scenario-b/data/kpm/kpm_measurements.csv",
+  "measurement_count": 5,
+  "measurements": [
+    {
+      "timestamp": "test-1",
+      "PRB_usage_DL": 35.0,
+      "PRB_usage_UL": 20.0,
+      "DRB_UEThpDl": 45.2,
+      "DRB_UEThpUl": 12.4
+    },
+    {
+      "timestamp": "test-2",
+      "PRB_usage_DL": 65.0,
+      "PRB_usage_UL": 40.0,
+      "DRB_UEThpDl": 38.5,
+      "DRB_UEThpUl": 10.2
+    },
+    {
+      "timestamp": "test-3",
+      "PRB_usage_DL": 88.0,
+      "PRB_usage_UL": 55.0,
+      "DRB_UEThpDl": 18.3,
+      "DRB_UEThpUl": 8.1
+    },
+    {
+      "timestamp": "test-4",
+      "PRB_usage_DL": 92.0,
+      "PRB_usage_UL": 82.0,
+      "DRB_UEThpDl": 12.1,
+      "DRB_UEThpUl": 5.4
+    },
+    {
+      "timestamp": "test-5",
+      "PRB_usage_DL": 42.0,
+      "PRB_usage_UL": 30.0,
+      "DRB_UEThpDl": 40.5,
+      "DRB_UEThpUl": 11.8
+    }
+  ]
+}

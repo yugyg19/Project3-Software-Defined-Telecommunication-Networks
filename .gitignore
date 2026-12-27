@@ -1,0 +1,35 @@
+# Credentials and private configuration
+.env
+.env.*
+**/.env
+**/.env.*
+*ue_5g_zmq.conf*
+**/ue_5g_zmq.conf*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Build files and binaries
+build/
+**/build/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.o
+*.so
+*.a
+
+# Large source/build dependencies
+deployment/
+
+# Private UE configuration and submission archive
+configs/srsue/
+results/ue_5g_zmq.conf
+Project3_Scenario_B_Submission.zip
+
+# Temporary files
+*.tmp
+*.log.*
+logs/
